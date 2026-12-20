@@ -220,14 +220,7 @@ Infinite Phenomena (Top-N actionable research questions)
 
 ## 许可 / License
 
-© 王润圆 (Wang Runyuan) 2026. 保留所有权利 / All rights reserved.
-
-- ✅ 允许 / Allowed：分享、改编、学习研究使用
-  Sharing, adaptation, and use for study and research
-- ❌ 禁止 / Prohibited：任何形式的商业使用
-  Any form of commercial use
-- 使用时须署名 / Attribution required：王润圆 · 昆明医科大学营养与食品卫生学硕士
-  Wang Runyuan · Kunming Medical University · Master of Nutrition and Food Hygiene
+© 王润圆 (Wang Runyuan) 2026. 原创且有权授权内容适用 MITNC-1.0，详见 [LICENSE](LICENSE) 和 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。保留原作者署名：王润圆 · 昆明医科大学营养与食品卫生硕士。
 
 ---
 
@@ -237,11 +230,10 @@ Infinite Phenomena (Top-N actionable research questions)
 
 ## 📜 许可 · License
 
-本项目为公益开源，采用 **MIT 许可证**：
+本项目原创且有权授权的内容采用 **MIT + NO CLAUDE（MITNC-1.0）**，详见 [LICENSE](LICENSE)。除协议明确排除的主体及用途外，允许学习、研究、修改、分发和商业使用，须遵守署名及下游许可条款。第三方材料及既有版本的已授许可不受影响。
 
-- ✅ **随意使用**：学习、研究、转载、二次创作、**商用也可以** —— 保留原作者署名（王润圆 Runyuan Wang）就好啦 💛
-- 🌱 开源是为了帮助更多的人。
+Original content that the author has rights to license is available under **MIT + NO CLAUDE (MITNC-1.0)**, subject to [LICENSE](LICENSE). This is source-available, not OSI-approved open source. Third-party materials and rights already granted under earlier versions retain their existing terms.
 
-This project is public-welfare open source under the **MIT License** — free for anything, **including commercial use**; just keep the original credit ("Runyuan Wang") 💛
+© 2026 王润圆 Runyuan Wang · MITNC-1.0
 
-© 2026 王润圆 Runyuan Wang · MIT License
+具体保留文件与第三方边界见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。
